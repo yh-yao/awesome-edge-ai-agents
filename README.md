@@ -194,6 +194,8 @@ Quantization cheat sheet: **Q4_K_M / AWQ-INT4** is the default phone/Jetson trad
 - [WERR](https://github.com/pCwOrM/werr) - **2026 · Edge/MCU** - Zero-memory, sub-2ms machine-native System-1 reflex decision engine using 24-byte fractal coordinate seeds for air-gapped edge agents. ([Paper](https://doi.org/10.5281/zenodo.22867426))
 - [WerreduR](https://github.com/jesmaat/WerreduR) — **2026 · Edge/MCU** — Procedural Fractal Cognitive Reflex Engine & 24-byte zero-storage difficulty controller for adaptive educational AI on edge devices (30.4 μs decision latency, Lean 4 verified). ([Paper](https://doi.org/10.5281/zenodo.23128224))
 - [Desert Ant Labs](https://desertant.com/) - **2026 · Phone / Web** - On-device task models for speech recognition, PII redaction, moderation and language ID behind one SDK for Swift, Kotlin and JS. Source-available, not OSI
+- [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) - **2026 · Phone** - Offline iPhone and Android app: GGUF LLM chat, vision, Whisper speech-to-text, Stable Diffusion image generation and tool calling, all on the device. MIT
+- [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - **2026 · Laptop / Desktop** - On-device AI assistant for macOS, Windows and Linux: local model chat, image generation, file search, MCP tools, Whisper speech-to-text and an OpenAI-compatible local API. AGPL-3.0 core, optional paid Pro
 
 ---
 
