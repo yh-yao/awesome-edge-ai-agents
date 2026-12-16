@@ -154,6 +154,7 @@ Small models that are actually used as agent backbones on phones, NPUs, and SBCs
 | **Moonshine Tiny/Base** | 27M / 61M | ASR | Edge speech without Whisper-scale decode | [Code](https://github.com/usefulsensors/moonshine) |
 | **Piper / Kokoro** | &lt;100M | TTS | Local voice for agents | [Piper](https://github.com/rhasspy/piper) |
 | **SimThink D** | 265,665 params | Text → action | Picks one action in about 2 ms on one desktop CPU core; trains on a CPU; works as a local fallback when a cloud answer is late | [Code](https://github.com/MSSJ-AI-ORG/simthinkd) \| [Paper](https://doi.org/10.5281/zenodo.23111659) |
+| **DecisionGator** | 435M (4/8-bit, 578 MB) | Text → yes/no, choice | A local decision gate for agents: one native library returns a probability, not prose, in about 0.1–0.3 s on a laptop CPU; no network | [Code](https://github.com/CarlFreeAiEngineer/DecisionGator) |
 
 Quantization cheat sheet: **Q4_K_M / AWQ-INT4** is the default phone/Jetson tradeoff. Use **Q8** only if quality is the bottleneck; **1.58-bit / 2-bit** when RAM is the bottleneck.
 
