@@ -131,6 +131,7 @@ This repo tracks the latest progress in making multimodal AI **efficient, deploy
 | FlashTTS | arXiv | 2025 | [Paper](https://arxiv.org/abs/2509.00195) | Test-time scaling for agentic LLMs on edge; +2.2× goodput. |
 | AutoDroid / AutoDroid-V2 | MobiCom | 2024–25 | [Paper](https://arxiv.org/abs/2308.15272) | On-device + LLM hybrid Android task automation. |
 | SeeClick / ShowUI | CVPR / arXiv | 2024–25 | [Paper](https://arxiv.org/abs/2401.10935) | Grounded GUI understanding for click agents. |
+| [ReMynd](https://remyndai.com) | - | - | - | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. |
 
 
 ---
