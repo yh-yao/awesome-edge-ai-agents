@@ -197,7 +197,7 @@ Quantization cheat sheet: **Q4_K_M / AWQ-INT4** is the default phone/Jetson trad
 - [Desert Ant Labs](https://desertant.com/) - **2026 · Phone / Web** - On-device task models for speech recognition, PII redaction, moderation and language ID behind one SDK for Swift, Kotlin and JS. Source-available, not OSI
 - [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM) - **2026 · Phone** - Offline iPhone and Android app: GGUF LLM chat, vision, Whisper speech-to-text, Stable Diffusion image generation and tool calling, all on the device. MIT
 - [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - **2026 · Laptop / Desktop** - On-device AI assistant for macOS, Windows and Linux: local model chat, image generation, file search, MCP tools, Whisper speech-to-text and an OpenAI-compatible local API. AGPL-3.0 core, optional paid Pro
-- - [Core-7 Protocol](https://github.com/testcar26-hash/core7-protocol) - **2026 · Edge/MCU** - Deterministic 7-operator C99 control runtime (`1,193 bytes` static SRAM, zero `malloc`) for executing branching LLM logic, nanosecond/microsecond rollbacks, and `JSON` tool bridges over `94–111 byte` LoRa radio packets (includes reproducible offline benchmarks). MIT
+- [Core-7 Protocol](https://github.com/testcar26-hash/core7-protocol) - **2026 · Edge/MCU** - Deterministic 7-operator C99 control runtime (`1,193 bytes` static SRAM, zero `malloc`) for executing branching LLM logic, nanosecond/microsecond rollbacks, and `JSON` tool bridges over `94–111 byte` LoRa radio packets (includes reproducible offline benchmarks). MIT
 
 
 ---
