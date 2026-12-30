@@ -123,7 +123,7 @@ This repo tracks the latest progress in making multimodal AI **efficient, deploy
 
 | Title | Venue | Year | Materials | Description |
 |:------|:-----:|:----:|:---------:|:------------|
-| TickCUA | arXiv | 2026 | [Paper](https://arxiv.org/abs/2612.44286) \| [Code](https://huggingface.co/sungguk/TickCUA-0.2M) | 0.2M-parameter GUI policy for 10 Hz job-list monitoring on one CPU core. |
+| TickCUA | arXiv | 2026 | [Paper](https://arxiv.org/abs/2612.44286) \| [Code](https://huggingface.co/sungguk/TickCUA-0.2M) | 0.2M-parameter job-list policy. Decoded frames at 10 Hz use one CPU core. Live Chromium uses two inference threads. |
 | MobiAgent | arXiv | 2025 | [Paper](https://arxiv.org/abs/2509.00531) | Customizable mobile agents + acceleration + bench. |
 | EcoAgent | arXiv | 2025 | [Paper](https://arxiv.org/abs/2505.05440) | Cloud planner + on-device execution/observation. |
 | Mobile-Agent-v3 / GUI-Owl | arXiv | 2025 | [Paper](https://arxiv.org/abs/2508.15144) | Strong open GUI agents on AndroidWorld / OSWorld. |
